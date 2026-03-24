@@ -1,5 +1,6 @@
 # 💫 About Me:
-🔭 I’m currently working on building AI/ML projects with Python, Java, C, and C++
+🔭 I’m currently working on building AI/ML projects with Python  
+💻 I’m also focused on backend development, designing scalable and secure systems
 
 
 ## 🌐 Socials:
